@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Art Portfolio",
+  "description": "An elegant 16:9 interactive portfolio leveraging scroll offsets, blur trails, and micro-interactions to showcase film, music, code, and digital artworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
